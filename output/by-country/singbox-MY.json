@@ -4,25 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇲🇾 马来西亚 (Malaysia) 01 - xiaohe",
-      "server": "chongshifei.cpminig.com",
+      "server": "47.254.200.156",
       "server_port": 443,
-      "uuid": "725704a8-9fac-4151-9457-54aa81791643",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.maxis.com.my",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Wrd-edFwy_loFz3HohP24bbff-V-jxbayYt82tzprk8",
-          "short_id": "5d9ed463"
-        }
-      }
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
     },
     {
       "type": "selector",
