@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: quasarzone.com
+  server: 104.21.80.43
   port: 443
   udp: true
   type: vless
@@ -20,7 +20,7 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 02 - xiaohe
-  server: 172.64.156.164
+  server: www.hltv.org
   port: 443
   udp: true
   type: vless
@@ -34,7 +34,7 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 03 - xiaohe
-  server: 104.25.244.43
+  server: www.hltv.org
   port: 443
   udp: true
   type: vless
@@ -44,7 +44,7 @@ proxies:
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /
+    path: /fp=chrome
     headers:
       Host: xx.jimobenpao.com
 proxy-groups:
