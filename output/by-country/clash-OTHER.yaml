@@ -5,20 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 104.16.231.132
+  server: 104.18.2.92
   port: 443
   udp: true
   type: vless
-  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
   tls: true
-  servername: lay-prairie-corporation-lines.trycloudflare.com
+  servername: abibas.nl.eu.org
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /AXiiovrXQp
+    path: /l33tLhx0SFASG4l9FERJ1g
     headers:
-      Host: lay-prairie-corporation-lines.trycloudflare.com
+      Host: abibas.nl.eu.org
 proxy-groups:
 - name: PROXIES
   type: select
